@@ -1,0 +1,10 @@
+{
+  "toko": "Sasa Mini Market (Self-Checkout)",
+  "kasir": "Kalimatul Sa'diyah - 42240194",
+  "produk": [
+    { "id": "BR01", "nama": "Susu UHT Strawberry", "harga": 7500, "warna": "#F48FB1" },
+    { "id": "BR02", "nama": "Kopi Creamy Latte", "harga": 10000, "warna": "#8D6E63" },
+    { "id": "BR03", "nama": "Roti Tawar Lembut", "harga": 15000, "warna": "#FFE082" },
+    { "id": "BR04", "nama": "Snack Kentang", "harga": 12500, "warna": "#FFAB91" }
+  ]
+}
